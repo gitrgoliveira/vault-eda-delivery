@@ -21,7 +21,7 @@ ansible==14.6.0
     # via -r requirements.in
 ansible-compat==26.11.1
     # via ansible-lint
-ansible-core==2.21.6
+ansible-core==2.21.7
     # via
     #   ansible
     #   ansible-compat
@@ -59,7 +59,7 @@ dpath==2.2.0
     # via ansible-rulebook
 drools-jpy==0.4.1
     # via ansible-rulebook
-filelock==4.3.1
+filelock==4.3.2
     # via ansible-lint
 frozenlist==1.8.0
     # via
@@ -106,7 +106,7 @@ pathspec==1.1.1
     #   yamllint
 pexpect==4.9.0
     # via ansible-runner
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via black
 propcache==0.5.4
     # via
