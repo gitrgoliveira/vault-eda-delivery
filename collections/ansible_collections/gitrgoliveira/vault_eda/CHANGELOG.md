@@ -7,6 +7,12 @@ All notable changes to this collection will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.8] - 2026-12-10
+
+### Changed
+
+- Updated ansible from 14.6.0 to 14.7.0, black from 26.10.1 to 26.12.0, cryptography from 50.0.2 to 51.0.1, filelock from 4.3.2 to 4.4.2, idna from 3.20 to 3.21, platformdirs from 4.14.9 to 4.14.10, psycopg and psycopg-binary from 3.3.9 to 3.3.10 and wcmatch from 12.0.4 to 13.0 in requirements.txt.
+
 ## [0.1.7] - 2026-12-01
 
 ### Changed
