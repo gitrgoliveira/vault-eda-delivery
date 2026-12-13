@@ -76,6 +76,8 @@ jobs:
   # Main build and publish job
   build-and-publish:
     runs-on: ubuntu-latest
+    # GALAXY_API_KEY is a secret of this environment, which only main and v* tags can use.
+    environment: release
     needs: validate
     
     steps:
@@ -238,7 +240,7 @@ jobs:
         cd collections/ansible_collections/gitrgoliveira/vault_eda
         if [ -z "$GALAXY_API_KEY" ]; then
           echo "Error: GALAXY_API_KEY secret not set"
-          echo "Please add your Ansible Galaxy API key as a repository secret"
+          echo "Please add your Ansible Galaxy API key as a secret of the release environment"
           echo "Get your API key from: https://galaxy.ansible.com/me/preferences"
           exit 1
         fi
