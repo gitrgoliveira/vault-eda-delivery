@@ -41,7 +41,7 @@ attrs==26.1.0
     #   referencing
 black==26.12.0
     # via ansible-lint
-bracex==3.2.4
+bracex==3.4
     # via wcmatch
 cffi==2.1.1
     # via
@@ -59,13 +59,13 @@ dpath==2.2.0
     # via ansible-rulebook
 drools-jpy==0.4.1
     # via ansible-rulebook
-filelock==4.4.2
+filelock==4.7.0
     # via ansible-lint
 frozenlist==1.8.0
     # via
     #   aiohttp
     #   aiosignal
-idna==3.21
+idna==3.22
     # via yarl
 janus==1.2.0
     # via ansible-rulebook
@@ -73,7 +73,7 @@ jinja2==3.1.6
     # via
     #   ansible-core
     #   ansible-rulebook
-jpy==2.2.0
+jpy==2.3.0
     # via drools-jpy
 jsonschema==4.26.0
     # via
@@ -86,7 +86,7 @@ lockfile==0.12.2
     # via python-daemon
 markupsafe==3.0.4
     # via jinja2
-multidict==7.2.1
+multidict==7.3.0
     # via
     #   aiohttp
     #   yarl
@@ -106,27 +106,27 @@ pathspec==1.1.1
     #   yamllint
 pexpect==4.9.0
     # via ansible-runner
-platformdirs==4.14.10
+platformdirs==4.16.0
     # via black
 propcache==0.5.4
     # via
     #   aiohttp
     #   yarl
-psycopg==3.3.10
+psycopg==3.3.11
     # via ansible-rulebook
-psycopg-binary==3.3.10
+psycopg-binary==3.3.11
     # via psycopg
 ptyprocess==0.7.0
     # via pexpect
 pycparser==3.12
     # via cffi
-pyparsing==3.3.2
+pyparsing==3.3.4
     # via ansible-rulebook
 python-daemon==3.1.2
     # via ansible-runner
 pytokens==0.4.1
     # via black
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   ansible-compat
     #   ansible-core
@@ -141,7 +141,7 @@ referencing==0.37.0
     #   jsonschema-specifications
 resolvelib==1.2.1
     # via ansible-core
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   jsonschema
     #   referencing
@@ -161,7 +161,7 @@ typing-extensions==4.16.0
     #   referencing
 watchdog==6.0.0
     # via ansible-rulebook
-wcmatch==13.0
+wcmatch==13.0.2
     # via ansible-lint
 websockets==15.0.1
     # via
